@@ -5,21 +5,21 @@
 class OsirisjsonConsumer < Formula
   desc "Turn a validated OSIRIS JSON document into a deterministic, vendor-neutral Markdown report and a draw.io topology diagram."
   homepage "https://osirisjson.org/docs/consumers/getting-started/"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/osirisjson/osiris-consumers/releases/download/v0.1.0/osiris-consumers_0.1.0_darwin_amd64.tar.gz"
-      sha256 "1052648e40422462ca536a98e947f8c1edb15d1470670dc2deeefc450d5cac1d"
+      url "https://github.com/osirisjson/osiris-consumers/releases/download/v0.1.1/osiris-consumers_0.1.1_darwin_amd64.tar.gz"
+      sha256 "df644e191afbb2d1a53f8b905fc7ead6ebfa099e831575d05c46f4198af9da22"
 
       define_method(:install) do
         bin.install "osirisjson-consumer"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/osirisjson/osiris-consumers/releases/download/v0.1.0/osiris-consumers_0.1.0_darwin_arm64.tar.gz"
-      sha256 "19403ca636ba3c32db6afd6abe9473f426b7fbf49e360b46c3e9ded15fd72eec"
+      url "https://github.com/osirisjson/osiris-consumers/releases/download/v0.1.1/osiris-consumers_0.1.1_darwin_arm64.tar.gz"
+      sha256 "4a8ce8709ce06938611b844bf193c3bcc408b0a2e282963f25ac98b8d4ecf489"
 
       define_method(:install) do
         bin.install "osirisjson-consumer"
@@ -29,15 +29,15 @@ class OsirisjsonConsumer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/osirisjson/osiris-consumers/releases/download/v0.1.0/osiris-consumers_0.1.0_linux_amd64.tar.gz"
-      sha256 "e4551e9d461650cfdfb60b12fad58aabd50453bc49dbe7d8716b9ecf23dcf1b8"
+      url "https://github.com/osirisjson/osiris-consumers/releases/download/v0.1.1/osiris-consumers_0.1.1_linux_amd64.tar.gz"
+      sha256 "290428db77bc91494fed12955cbd4b4464ed51449670d33952f6e939bad59127"
       define_method(:install) do
         bin.install "osirisjson-consumer"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/osirisjson/osiris-consumers/releases/download/v0.1.0/osiris-consumers_0.1.0_linux_arm64.tar.gz"
-      sha256 "f202b739625a31f323cf2e5ab19794a861567d51a30feec7790c255352390347"
+      url "https://github.com/osirisjson/osiris-consumers/releases/download/v0.1.1/osiris-consumers_0.1.1_linux_arm64.tar.gz"
+      sha256 "fab27ba1a6c6ec21cba70af9489f8e0ae9eeb27ea7f7a6a2e9fbf45aa13475b0"
       define_method(:install) do
         bin.install "osirisjson-consumer"
       end
